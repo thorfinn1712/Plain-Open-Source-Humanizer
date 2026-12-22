@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="How Plain Spoken checks AI-sounding text and rewrites it to sound human — the checks, the score, the five tones and tips for natural results." />
+    <meta name="theme-color" content="#f5efe3" />
+    <title>How it works — Plain Spoken</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23b8431a'/%3E%3Cpath d='M8 24l2-6L21 7l4 4L14 22z' fill='none' stroke='%23fffcf5' stroke-width='2.2' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="site.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-head">
+      <div class="wrap head-row">
+        <a class="brand" href="index.html" aria-label="Plain Spoken home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.6-4.8L16.4 4.4l3.2 3.2L8.8 18.4z"/><path d="M14.4 6.4l3.2 3.2"/></svg>
+          </span>
+          <span>Plain Spoken</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+          <a href="app.html">Humanizer</a>
+          <a href="how-it-works.html" aria-current="page">How it works</a>
+          <a href="privacy.html">Privacy</a>
+          <a class="nav-cta" href="app.html">Open the humanizer</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-head">
+        <div class="wrap">
+          <h1 class="display display-lg">How Plain Spoken works</h1>
+          <p class="lede">No mystery box and no hidden model. Here is exactly what the checker looks at, how the score is built, and what the rewriter changes.</p>
+        </div>
+      </section>
+
+      <div class="wrap article">
+        <nav class="toc" aria-label="On this page">
+          <p>On this page</p>
+          <ol>
+            <li><a href="#check">What the checker looks for</a></li>
+            <li><a href="#score">How the score is built</a></li>
+            <li><a href="#tones">The five tones</a></li>
+            <li><a href="#rewrite">What the rewriter changes</a></li>
+            <li><a href="#tips">Tips for natural results</a></li>
+          </ol>
+        </nav>
+
+        <div class="article-body">
+          <section id="check">
+            <h2 class="display display-md">What the checker looks for</h2>
+            <p>The checker scans your text for patterns that show up again and again in machine writing. It looks at four things:</p>
+            <ul>
+              <li><strong>Template phrases.</strong> Over 100 words and phrases such as “furthermore”, “it is important to note”, “plays a crucial role”, “leverage”, “delve” and “in today's fast-paced world”. Each one carries a weight: the more strongly it signals AI writing, the heavier it counts.</li>
+              <li><strong>Sentence rhythm.</strong> Human writing tends to mix short sentences with longer ones. AI text often keeps every sentence about the same length, which reads as flat.</li>
+              <li><strong>Contractions.</strong> People write “don't”, “it's” and “we're”. Machine text often spells those out, so a long passage with zero contractions gets nudged upward.</li>
+              <li><strong>Sentence length and openers.</strong> Very long average sentences, or the same opener repeating (“Furthermore…”, “Moreover…”, “However…”), are counted as tells.</li>
+            </ul>
+            <p>The panel then shows you the evidence: each flagged phrase as a chip, and the sentences that stood out most, listed from strongest to mildest.</p>
+          </section>
+
+          <section id="score">
+            <h2 class="display display-md">How the score is built</h2>
+            <p>The score runs from 0 to 100 and estimates how AI-generated the text reads. It is deterministic: the same text always gets the same score.</p>
+            <p>The main ingredient is the density of flagged phrases — their combined weight per 100 words — run through a curve that rises quickly at first and levels off near the top. On top of that come smaller adjustments for the structural tells above. Here is roughly how to read the result:</p>
+            <div class="table-scroll">
+              <table class="tone-table">
+                <thead>
+                  <tr><th scope="col">Score</th><th scope="col">What it means</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>0–24</strong></td><td>Sounds quite human already.</td></tr>
+                  <tr><td><strong>25–49</strong></td><td>A little stiff — a light pass helps.</td></tr>
+                  <tr><td><strong>50–74</strong></td><td>Reads like AI. Definitely worth humanizing.</td></tr>
+                  <tr><td><strong>75–100</strong></td><td>Very AI-sounding. This needs a proper rewrite.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="note"><strong>Keep it in perspective.</strong> This is a transparent estimate built from known writing patterns, not a certified AI detector. Short texts are noisy, and every detector scores differently. Use the number as a guide, not a verdict.</p>
+          </section>
+
+          <section id="tones">
+            <h2 class="display display-md">The five tones</h2>
+            <p>Tone controls how much gets changed, how often contractions are used, and how conversational the result sounds.</p>
+            <div class="table-scroll">
+              <table class="tone-table">
+                <thead>
+                  <tr><th scope="col">Tone</th><th scope="col">Best for</th><th scope="col">What it does</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Natural</strong></td><td>Everyday writing</td><td>Balanced: clears the flagged phrases, adds contractions most of the time, keeps your meaning.</td></tr>
+                  <tr><td><strong>Casual</strong></td><td>Messages, social posts</td><td>Relaxed and chatty, with more contractions and conversational openers.</td></tr>
+                  <tr><td><strong>Polished but human</strong></td><td>Work email, reports</td><td>A light touch. Still reads like a person, but tidy enough for the workplace.</td></tr>
+                  <tr><td><strong>Bold</strong></td><td>Essays and posts that need punch</td><td>Direct and lean: trims filler words like “very” and “really” and tightens sentences.</td></tr>
+                  <tr><td><strong>Academic-safe</strong></td><td>Formal or academic writing</td><td>Keeps the register and structure, drops the stiffest phrases, and avoids contractions.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="rewrite">
+            <h2 class="display display-md">What the rewriter changes</h2>
+            <p>The rewriter is a set of plain-language rules, not a chatbot. In order, it:</p>
+            <ol>
+              <li>Swaps stiff phrases for plainer ones: “in order to” becomes “to”, “leverage” becomes “use”, “plays a crucial role” becomes “matters a lot”. Phrases the checker flags are always swapped, so the rewrite reliably clears them.</li>
+              <li>Swaps formal single words for everyday ones: “utilize” → “use”, “approximately” → “about”, “demonstrate” → “show”.</li>
+              <li>Adds contractions where people would naturally use them: “it is” → “it's”, “do not” → “don't”.</li>
+              <li>Varies the rhythm: joins two short neighbouring sentences now and then, trims template openers like “In conclusion,” and occasionally leads with a human opener.</li>
+              <li>Tidies up spacing, repeated words and capitalisation, then checks the ending punctuation.</li>
+            </ol>
+            <p>Because several steps involve a bit of randomness, pressing <strong>Another version</strong> produces a different rewrite of the same text. Compare the options and keep the one that sounds most like you.</p>
+          </section>
+
+          <section id="tips">
+            <h2 class="display display-md">Tips for natural results</h2>
+            <ul>
+              <li><strong>Give it a real paragraph.</strong> One or two sentences don't give the checker much to work with. Whole paragraphs score more reliably.</li>
+              <li><strong>Read it out loud.</strong> If you stumble over a phrase when reading aloud, press Another version or edit that line yourself. Your ear is the final judge.</li>
+              <li><strong>Rewrite in the right tone.</strong> Casual for a text to a friend, Polished but human for your manager, Academic-safe for coursework.</li>
+              <li><strong>Keep your facts and your voice.</strong> The rewriter changes wording, not meaning — so double-check names, numbers and anything you added from a source.</li>
+              <li><strong>Do the last 10% yourself.</strong> Add one specific detail only you could know. That does more for the writing than any tool can.</li>
+            </ul>
+            <div class="back-row">
+              <a class="btn btn-primary" href="app.html">Open the humanizer</a>
+              <a class="btn btn-quiet" href="index.html#faq">Read the FAQ</a>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-foot">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="index.html">
+              <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.6-4.8L16.4 4.4l3.2 3.2L8.8 18.4z"/><path d="M14.4 6.4l3.2 3.2"/></svg>
+              </span>
+              <span>Plain Spoken</span>
+            </a>
+            <p class="foot-note">A free humanizer and AI-text checker that runs entirely in your browser. No accounts, no tracking, no uploads.</p>
+          </div>
+          <div class="foot-col">
+            <h2>Use the tool</h2>
+            <ul>
+              <li><a href="app.html">Humanizer</a></li>
+              <li><a href="how-it-works.html">How it works</a></li>
+              <li><a href="privacy.html">Privacy</a></li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h2>Good to know</h2>
+            <ul>
+              <li><a href="index.html#limits">What it is and isn't</a></li>
+              <li><a href="index.html#faq">Common questions</a></li>
+              <li><a href="how-it-works.html#tips">Tips for natural results</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-bottom">
+          <span>Plain Spoken — free for everyone.</span>
+          <span>© <span id="year">2026</span> Plain Spoken</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

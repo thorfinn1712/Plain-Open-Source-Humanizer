@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Plain Spoken is a free humanizer and AI-text checker. Paste AI-sounding writing, see what gives it away, and rewrite it to sound human. No account, no subscription, nothing uploaded." />
+    <meta name="theme-color" content="#f5efe3" />
+    <title>Plain Spoken — free humanizer and AI-text checker</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23b8431a'/%3E%3Cpath d='M8 24l2-6L21 7l4 4L14 22z' fill='none' stroke='%23fffcf5' stroke-width='2.2' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="site.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-head">
+      <div class="wrap head-row">
+        <a class="brand" href="index.html" aria-label="Plain Spoken home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.6-4.8L16.4 4.4l3.2 3.2L8.8 18.4z"/><path d="M14.4 6.4l3.2 3.2"/></svg>
+          </span>
+          <span>Plain Spoken</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+          <a href="app.html">Humanizer</a>
+          <a href="how-it-works.html">How it works</a>
+          <a href="privacy.html">Privacy</a>
+          <a class="nav-cta" href="app.html">Open the humanizer</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <h1 class="display display-xl">Sound like a person wrote it.</h1>
+            <p class="lede">Plain Spoken checks how AI-generated your text reads, then rewrites the stiff, robotic parts into words you'd actually say. Free, private, and it all happens in your browser.</p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="app.html">Humanize my text</a>
+              <a class="btn btn-quiet" href="how-it-works.html">See how it works</a>
+            </div>
+            <ul class="facts">
+              <li>No account</li>
+              <li>No subscription</li>
+              <li>No word limit</li>
+              <li>Text stays on your device</li>
+            </ul>
+          </div>
+
+          <aside class="proof" aria-label="Example of a before and after rewrite">
+            <div class="proof-top">
+              <span id="proof-label">Your text, checked</span>
+              <span class="proof-scores">
+                <span class="pill pill-ai" id="proof-before">97% AI-sounding</span>
+                <span aria-hidden="true">→</span>
+                <span class="pill pill-ok" id="proof-after">5% after rewrite</span>
+              </span>
+            </div>
+            <p class="proof-text" id="proof-original">Furthermore, it is <mark>important to note</mark> that artificial intelligence is able to <mark>leverage</mark> data <mark>in order to</mark> <mark>enhance</mark> decision-making. Moreover, this technology <mark>plays a crucial role in today's fast-paced</mark> world.</p>
+            <p class="proof-rule">After the rewrite</p>
+            <p class="proof-after" id="proof-rewrite"><mark>Also, worth noting:</mark> artificial intelligence can use data to improve decision-making. <mark>Also,</mark> this technology matters a lot <mark>these days.</mark></p>
+            <div class="proof-foot">
+              <span id="proof-caption">The marked words are what the checker flags.</span>
+              <button class="proof-btn" type="button" id="proof-next">Another example</button>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- What it does -->
+      <section class="band band-wash" id="what">
+        <div class="wrap">
+          <div class="band-head">
+            <h2 class="display display-lg">Check it, then fix it.</h2>
+            <p class="lede">Two tools on one page. The checker tells you why the text reads like a machine wrote it, and the rewriter takes those parts out.</p>
+          </div>
+          <div class="spread">
+            <div class="feature">
+              <h3 class="display-md">The AI-detection check</h3>
+              <p>Paste your text and the score updates as you type. You get a 0–100 estimate plus the evidence behind it: which phrases tipped it off, how steady the sentence rhythm is, whether there are any contractions, and how long the sentences run.</p>
+              <ul class="chips" aria-label="Examples of phrases the checker flags">
+                <li>furthermore</li>
+                <li>it is important to note</li>
+                <li>plays a crucial role</li>
+                <li>leverage</li>
+                <li>in today's fast-paced world</li>
+                <li>delve</li>
+              </ul>
+              <p class="feature-meta">Over 100 tell-tale phrases and patterns. Every flagged sentence is shown with the reason it stood out.</p>
+            </div>
+            <div class="feature">
+              <h3 class="display-md">The humanizer</h3>
+              <p>One press rewrites the flagged phrases into plainer words, adds contractions where people would use them, and varies sentence length and openers so paragraphs stop sounding like a template. Pick one of five tones, and press again for a different version until one sounds like you.</p>
+              <ul class="chips" aria-label="Available tones">
+                <li>Natural</li>
+                <li>Casual</li>
+                <li>Polished but human</li>
+                <li>Bold</li>
+                <li>Academic-safe</li>
+              </ul>
+              <p class="feature-meta">A before-and-after score shows how much the rewrite helped. Copy the result with one click.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How it works -->
+      <section class="band" id="how">
+        <div class="wrap">
+          <div class="band-head">
+            <h2 class="display display-lg">Three steps, about a minute.</h2>
+            <p class="lede">Nothing to install and nothing to sign up for. Open the page and paste.</p>
+          </div>
+          <ol class="steps">
+            <li>
+              <span class="step-num" aria-hidden="true">1</span>
+              <h3>Paste your text</h3>
+              <p>The checker reads it straight away and shows the score along with the exact phrases and sentences that gave it away.</p>
+            </li>
+            <li>
+              <span class="step-num" aria-hidden="true">2</span>
+              <h3>Pick a tone and rewrite</h3>
+              <p>Choose how human you want it to sound, from casual to academic-safe, then press Humanize. Not quite right? Press again for another take.</p>
+            </li>
+            <li>
+              <span class="step-num" aria-hidden="true">3</span>
+              <h3>Compare and copy</h3>
+              <p>Switch the checker between your original and the rewrite to see what changed, then copy the version you like best.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Free band -->
+      <div class="wrap">
+        <section class="free-band" aria-labelledby="free-title">
+          <div>
+            <h2 class="display display-lg" id="free-title">Free, and built to stay that way.</h2>
+            <p>Most writing tools charge a monthly fee because every press of a button costs them money on a server. Plain Spoken has no server to pay for: the checking and rewriting happen on your own device.</p>
+            <a class="btn btn-light" href="app.html">Try it — no sign-up</a>
+          </div>
+          <ul class="free-points">
+            <li>No account, no email, no card</li>
+            <li>No subscription or paywalled “pro” mode</li>
+            <li>No word limit and no watermark on what you copy</li>
+            <li>Nothing is uploaded, so there is nothing to store or sell</li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- Straight talk -->
+      <section class="band band-wash" id="limits">
+        <div class="wrap straight">
+          <div>
+            <p class="kicker">Straight talk</p>
+            <h2 class="display display-lg">What it is — and what it isn't.</h2>
+          </div>
+          <ul class="straight-list">
+            <li>
+              <strong>It's an explainable estimate, not a certified AI detector.</strong>
+              The score comes from known AI writing patterns. Short texts are noisy, and no tool can guarantee how another detector will score your writing.
+            </li>
+            <li>
+              <strong>It's a rule-based rewriter, not a magic “undetectable” button.</strong>
+              It makes stiff text read naturally and keeps your meaning intact. The ideas and the final edit are still yours to own.
+            </li>
+            <li>
+              <strong>It's for polishing your own drafts.</strong>
+              Use it on text you're working on or have permission to edit, and follow the rules of your school, employer or publisher.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="band" id="faq">
+        <div class="wrap">
+          <div class="band-head">
+            <h2 class="display display-lg">Questions people ask.</h2>
+            <p class="lede">Short answers. The <a href="how-it-works.html" style="text-decoration-color: var(--pen); text-underline-offset: 3px;">how-it-works page</a> goes deeper.</p>
+          </div>
+          <div class="faq">
+            <details open>
+              <summary>Is it really free? What's the catch?</summary>
+              <p>Yes, and there's no catch. The tool runs entirely in your browser, so there are no server bills, no paid API, and no reason to charge. Nothing is held back behind a “pro” plan.</p>
+            </details>
+            <details>
+              <summary>Do I need an account?</summary>
+              <p>No. There's nothing to sign up for and nothing to log in to. Open the page and paste.</p>
+            </details>
+            <details>
+              <summary>Is my text private?</summary>
+              <p>Yes. Your writing never leaves your device — it isn't uploaded or sent anywhere. It's kept only in your own browser so it's still there when you come back. See the <a href="privacy.html">privacy page</a> for details.</p>
+            </details>
+            <details>
+              <summary>Is there a word limit?</summary>
+              <p>No. Longer texts take a little longer to process, but there's no cap and no counter.</p>
+            </details>
+            <details>
+              <summary>Will this make my text “undetectable”?</summary>
+              <p>No tool can promise that, because AI detectors disagree with each other and change often. Plain Spoken removes the most common machine-writing tells and makes the text read naturally. Think of it as a strong edit, not a guarantee.</p>
+            </details>
+            <details>
+              <summary>Which tone should I pick?</summary>
+              <p>Start with Natural. Use Casual for social posts and messages, Polished but human for work email, Bold for essays and posts that need punch, and Academic-safe when you want to keep a formal register with a lighter touch.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Closing CTA -->
+      <section class="close-band band-wash">
+        <div class="wrap">
+          <h2 class="display display-lg">Paste the paragraph. Get your voice back.</h2>
+          <p class="lede">Free, private, and there whenever you need it.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="app.html">Open the humanizer</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-foot">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="index.html">
+              <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.6-4.8L16.4 4.4l3.2 3.2L8.8 18.4z"/><path d="M14.4 6.4l3.2 3.2"/></svg>
+              </span>
+              <span>Plain Spoken</span>
+            </a>
+            <p class="foot-note">A free humanizer and AI-text checker that runs entirely in your browser. No accounts, no tracking, no uploads.</p>
+          </div>
+          <div class="foot-col">
+            <h2>Use the tool</h2>
+            <ul>
+              <li><a href="app.html">Humanizer</a></li>
+              <li><a href="how-it-works.html">How it works</a></li>
+              <li><a href="privacy.html">Privacy</a></li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h2>Good to know</h2>
+            <ul>
+              <li><a href="index.html#limits">What it is and isn't</a></li>
+              <li><a href="index.html#faq">Common questions</a></li>
+              <li><a href="how-it-works.html#tips">Tips for natural results</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-bottom">
+          <span>Plain Spoken — free for everyone.</span>
+          <span>© <span id="year">2026</span> Plain Spoken</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
